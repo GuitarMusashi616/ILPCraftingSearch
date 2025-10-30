@@ -1,0 +1,36 @@
+WARNING:root:upgrade_aquatic:branch_coral has no corresponding id for {'outputDisplayName': 'Black Dye', 'outputName': 'minecraft:black_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:branch_coral'}, {'item': 'upgrade_aquatic:branch_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:pillow_coral has no corresponding id for {'outputDisplayName': 'White Dye', 'outputName': 'minecraft:white_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:pillow_coral'}, {'item': 'upgrade_aquatic:pillow_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:finger_coral has no corresponding id for {'outputDisplayName': 'Orange Dye', 'outputName': 'minecraft:orange_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:finger_coral'}, {'item': 'upgrade_aquatic:finger_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:petal_coral has no corresponding id for {'outputDisplayName': 'Light Blue Dye', 'outputName': 'minecraft:light_blue_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:petal_coral'}, {'item': 'upgrade_aquatic:petal_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:star_coral has no corresponding id for {'outputDisplayName': 'Lime Dye', 'outputName': 'minecraft:lime_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:star_coral'}, {'item': 'upgrade_aquatic:star_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:chrome_coral has no corresponding id for {'outputDisplayName': 'Gray Dye', 'outputName': 'minecraft:gray_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:chrome_coral'}, {'item': 'upgrade_aquatic:chrome_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:acan_coral has no corresponding id for {'outputDisplayName': 'Cyan Dye', 'outputName': 'minecraft:cyan_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:acan_coral'}, {'item': 'upgrade_aquatic:acan_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:silk_coral has no corresponding id for {'outputDisplayName': 'Purple Dye', 'outputName': 'minecraft:purple_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:silk_coral'}, {'item': 'upgrade_aquatic:silk_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:rock_coral has no corresponding id for {'outputDisplayName': 'Brown Dye', 'outputName': 'minecraft:brown_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:rock_coral'}, {'item': 'upgrade_aquatic:rock_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:upgrade_aquatic:moss_coral has no corresponding id for {'outputDisplayName': 'Green Dye', 'outputName': 'minecraft:green_dye', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [[{'item': 'upgrade_aquatic:moss_coral'}, {'item': 'upgrade_aquatic:moss_coral_fan'}]], 'height': 3, 'width': 3}
+WARNING:root:only positive products
+:{recipe}
+WARNING:root:skipping recipe: {'outputDisplayName': 'Example Hammer', 'outputName': 'silentgear:hammer', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [{'item': 'silentgear:hammer_head'}, {'type': 'silentgear:part_type', 'part_type': 'silentgear:rod'}], 'height': 3, 'width': 3}
+has weird ingredients: [{'item': 'silentgear:hammer_head'}, {'type': 'silentgear:part_type', 'part_type': 'silentgear:rod'}]
+WARNING:root:skipping recipe: {'outputDisplayName': 'Example Prospector Hammer', 'outputName': 'silentgear:prospector_hammer', 'outputAmount': 1, 'type': 'crafting', 'ingredients': [{'item': 'silentgear:prospector_hammer_head'}, {'type': 'silentgear:part_type', 'part_type': 'silentgear:rod'}], 'height': 3, 'width': 3}
+has weird ingredients: [{'item': 'silentgear:prospector_hammer_head'}, {'type': 'silentgear:part_type', 'part_type': 'silentgear:rod'}]
+WARNING:root:skipping recipe: {'outputDisplayName': 'Treated Wood Planks', 'outputName': 'immersiveengineering:treated_wood_horizontal', 'outputAmount': 8, 'type': 'crafting', 'ingredients': [{'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'forge:creosote', 'amount': 1000, 'type': 'immersiveengineering:fluid'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}], 'height': 3, 'width': 3}
+has weird ingredients: [{'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'forge:creosote', 'amount': 1000, 'type': 'immersiveengineering:fluid'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}, {'tag': 'minecraft:planks'}]
